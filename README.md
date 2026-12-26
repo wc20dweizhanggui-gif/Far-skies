@@ -1,4 +1,3 @@
-Full project description for README.md
 Far Skies
 Beyond the horizon lies an entire universe.
 Far Skies transforms Minecraft into a universe of interconnected, procedurally generated cube planets. From tiny, mineral-rich moons to enormous worlds covered in alien forests, every destination offers a different landscape, atmosphere and opportunity for exploration.
