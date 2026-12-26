@@ -1,1 +1,5 @@
-Explore an infinite galaxy of procedurally generated cube planets. Pilot spaceships, discover exotic biomes, experience cinematic planetary landings, customize entire solar systems and survive interplanetary expeditions. An independent Fabric expansion of Cubism for Minecraft 26.4+.
+![Minecraft](https://img.shields.io/badge/Minecraft-26.4%20%7C%2026.4.1-green)
+![Fabric](https://img.shields.io/badge/Loader-Fabric-blue)
+![Status](https://img.shields.io/badge/Status-Public%20Beta-orange)
+![Downloads](https://img.shields.io/github/downloads/wc20dweizhanggui-gif/Far-Skies/total)
+![Stars](https://img.shields.io/github/stars/wc20dweizhanggui-gif/Far-Skies)
