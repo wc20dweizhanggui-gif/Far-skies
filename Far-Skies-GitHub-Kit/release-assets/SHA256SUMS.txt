@@ -1,0 +1,2 @@
+2ce0edf93ac025d24bb4172e870ac44221a8c3cc7d0c02e77267b5ae2780f4e0  cubism-far-skies-1.4.0-fabric-26.4.1.jar
+c6829a4bf69b671d6e5f564796df6ec2cb9924fdc4e85ef3c00e51e0d4dce1bf  Far-Skies-Guide-1.4.html

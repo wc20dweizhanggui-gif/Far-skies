@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  " A ",
+  "ICI",
+  "RFR"
+ ],
+ "key": {
+  "A": "minecraft:amethyst_shard",
+  "I": "minecraft:iron_ingot",
+  "C": "minecraft:compass",
+  "R": "minecraft:redstone",
+  "F": "minecraft:fire_charge"
+ },
+ "result": {
+  "id": "farskies:kestrel",
+  "count": 1
+ }
+}

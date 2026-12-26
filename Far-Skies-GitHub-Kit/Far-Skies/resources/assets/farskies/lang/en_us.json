@@ -1,0 +1,15 @@
+{
+  "generator.farskies.genesis": "Far Skies • Genesis",
+  "generator.farskies.atlas": "Far Skies • Atlas",
+  "generator.farskies.giants": "Far Skies • Giants",
+  "item.farskies.kestrel": "Kestrel Flight Core",
+  "entity.farskies.kestrel": "Kestrel",
+  "key.farskies.chart": "Open star chart / skip sequence",
+  "key.category.farskies.navigation": "Far Skies",
+  "generator.farskies.galaxy": "Far Skies • Infinite Galaxy",
+  "gamerule.farskies.expedition": "Far Skies • Expedition rules",
+  "gamerule.farskies.survey_gate": "Far Skies • Survey before discovery",
+  "gamerule.farskies.fuel_multiplier": "Far Skies • Flight fuel multiplier",
+  "gamerule.farskies.jump_height": "Far Skies • Jump height above sea level",
+  "gamerule.farskies.damage_lock": "Far Skies • Damage lock in seconds"
+}

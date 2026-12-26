@@ -1,0 +1,28 @@
+{
+  "required": true,
+  "package": "dev.farskies.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "SharedSkyPass",
+    "FinishSky",
+    "CloudShell",
+    "OrbitCulling",
+    "CubeWeather",
+    "OrbitFocus",
+    "AirResolution",
+    "SkyAccess",
+    "FlightDistance"
+  ],
+  "mixins": [
+    "PlanetSeed",
+    "ServerAccess",
+    "SeamAccess",
+    "ExoticTerrain",
+    "SmallRadius",
+    "SmallCodec",
+    "BareFeatures"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

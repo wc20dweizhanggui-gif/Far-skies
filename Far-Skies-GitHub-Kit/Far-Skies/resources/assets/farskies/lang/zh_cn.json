@@ -1,0 +1,15 @@
+{
+  "generator.farskies.genesis": "远空 • 星系生成器",
+  "generator.farskies.atlas": "远空 • 星图",
+  "generator.farskies.giants": "远空 • 巨行星",
+  "item.farskies.kestrel": "红隼号飞行核心",
+  "entity.farskies.kestrel": "红隼号",
+  "key.farskies.chart": "打开星图 / 跳过动画",
+  "key.category.farskies.navigation": "远空",
+  "generator.farskies.galaxy": "远空 • 无限星系",
+  "gamerule.farskies.expedition": "远空 • 远征生存规则",
+  "gamerule.farskies.survey_gate": "远空 • 探索新星球前必须调查",
+  "gamerule.farskies.fuel_multiplier": "远空 • 飞行燃料倍率",
+  "gamerule.farskies.jump_height": "远空 • 跃迁最低相对海拔",
+  "gamerule.farskies.damage_lock": "远空 • 受伤后禁飞秒数"
+}
