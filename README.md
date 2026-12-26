@@ -1,2 +1,1 @@
-# Far-skies
-Explore procedurally generated cube planets, pilot the Kestrel and prospect for ore on tiny moons. An independent Fabric fork of Cubism for Minecraft Java 26.4 and 26.4.1.
+Explore an infinite galaxy of procedurally generated cube planets. Pilot spaceships, discover exotic biomes, experience cinematic planetary landings, customize entire solar systems and survive interplanetary expeditions. An independent Fabric expansion of Cubism for Minecraft 26.4+.
